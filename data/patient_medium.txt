@@ -1,0 +1,111 @@
+  HOSPITAL PATIENT BATCH LOG - MEDIUM DATASET (10 RECORDS)
+
+[REC-001] ID: P-4041 | Name: Anjad Nabil Rabaya | Age: 33 | Gender: F | Blood: O- | BP: 115/75 | HR: 72 | Diagnosis: Migraine without aura | Meds: Sumatriptan 50mg | Doctor: Dr. Taher Ziad
+[REC-002] ID: P-4042 | Name: Fouad Kareem Barakat | Age: 59 | Gender: M | Blood: B+ | BP: 145/92 | HR: 84 | Diagnosis: Essential Hypertension | Meds: Amlodipine 5mg, Lisinopril 10mg | Doctor: Dr. Samer Qasem
+[REC-003] ID: P-4043 | Name: Baraa Yousef Al-Masri | Age: 28 | Gender: F | Blood: A- | BP: 110/70 | HR: 68 | Diagnosis: Iron Deficiency Anemia | Meds: Ferrous Sulfate 325mg | Doctor: Dr. Mona Saleh
+[REC-004] ID: P-4044 | Name: Amjad Ghassan Odeh | Age: 46 | Gender: M | Blood: AB+ | BP: 132/86 | HR: 79 | Diagnosis: Type 2 Diabetes Mellitus | Meds: Metformin 850mg BID | Doctor: Dr. Waleed Taha
+[REC-005] ID: P-4045 | Name: Esraa Adel Shami | Age: 22 | Gender: F | Blood: O+ | BP: 118/76 | HR: 88 | Diagnosis: Acute Gastritis | Meds: Omeprazole 20mg | Doctor: Dr. Hani Jaber
+[REC-006] ID: P-4046 | Name: Mohannad Zaki Hamdan | Age: 64 | Gender: M | Blood: A+ | BP: 138/88 | HR: 71 | Diagnosis: Osteoarthritis of Knee | Meds: Celecoxib 200mg | Doctor: Dr. Fadi Nassar
+[REC-007] ID: P-4047 | Name: Reem SuhailAwad | Age: 41 | Gender: F | Blood: B- | BP: 122/80 | HR: 75 | Diagnosis: Hypothyroidism | Meds: Levothyroxine 75mcg | Doctor: Dr. Waleed Taha
+[REC-008] ID: P-4048 | Name: Omar Tariq Al-Jundi | Age: 19 | Gender: M | Blood: O+ | BP: 120/78 | HR: 64 | Diagnosis: Sprained Right Ankle | Meds: Ibuprofen 400mg TID | Doctor: Dr. Fadi Nassar
+[REC-009] ID: P-4049 | Name: Dalia Ibrahim Sabbagh | Age: 51 | Gender: F | Blood: A+ | BP: 126/82 | HR: 77 | Diagnosis: Allergic Rhinitis | Meds: Loratadine 10mg | Doctor: Dr. Layla Haddad
+[REC-010] ID: P-4050 | Name: Yasser Kamal Mansour | Age: 61 | Gender: M | Blood: O- | BP: 140/90 | HR: 82 | Diagnosis: Hyperlipidemia | Meds: Atorvastatin 20mg | Doctor: Dr. Samer Qasem
+
+[REC-011] ID: P-4051 | Name: Salma Nabil Darwish | Age: 34 | Gender: F | Blood: O- | BP: 115/75 | HR: 72 | Diagnosis: Migraine without aura | Meds: Sumatriptan 50mg | Doctor: Dr. Rami Ziad
+[REC-012] ID: P-4052 | Name: Kareem Fouad Barakat | Age: 58 | Gender: M | Blood: B+ | BP: 145/92 | HR: 84 | Diagnosis: Essential Hypertension | Meds: Amlodipine 5mg, Lisinopril 10mg | Doctor: Dr. Samer Qasem
+[REC-013] ID: P-4053 | Name: Huda Yousef Al-Masri | Age: 29 | Gender: F | Blood: A- | BP: 110/70 | HR: 68 | Diagnosis: Iron Deficiency Anemia | Meds: Ferrous Sulfate 325mg | Doctor: Dr. Mona Saleh
+[REC-014] ID: P-4054 | Name: Basel Ghassan Odeh | Age: 47 | Gender: M | Blood: AB+ | BP: 132/86 | HR: 79 | Diagnosis: Type 2 Diabetes Mellitus | Meds: Metformin 850mg BID | Doctor: Dr. Waleed Taha
+[REC-015] ID: P-4055 | Name: Nourhan Adel Shami | Age: 22 | Gender: F | Blood: O+ | BP: 118/76 | HR: 88 | Diagnosis: Acute Gastritis | Meds: Omeprazole 20mg | Doctor: Dr. Hani Jaber
+[REC-016] ID: P-4056 | Name: Mahmoud Zaki Hamdan | Age: 65 | Gender: M | Blood: A+ | BP: 138/88 | HR: 71 | Diagnosis: Osteoarthritis of Knee | Meds: Celecoxib 200mg | Doctor: Dr. Fadi Nassar
+[REC-017] ID: P-4057 | Name: Lina SuhailAwad | Age: 41 | Gender: F | Blood: B- | BP: 122/80 | HR: 75 | Diagnosis: Hypothyroidism | Meds: Levothyroxine 75mcg | Doctor: Dr. Waleed Taha
+[REC-018] ID: P-4058 | Name: Omar Tariq Al-Jundi | Age: 19 | Gender: M | Blood: O+ | BP: 120/78 | HR: 64 | Diagnosis: Sprained Right Ankle | Meds: Ibuprofen 400mg TID | Doctor: Dr. Fadi Nassar
+[REC-019] ID: P-4059 | Name: Dalia Ibrahim Sabbagh | Age: 52 | Gender: F | Blood: A+ | BP: 126/82 | HR: 77 | Diagnosis: Allergic Rhinitis | Meds: Loratadine 10mg | Doctor: Dr. Layla Haddad
+[REC-012] ID: P-4060 | Name: Yasser Kamal Mansour | Age: 61 | Gender: M | Blood: O- | BP: 140/90 | HR: 82 | Diagnosis: Hyperlipidemia | Meds: Atorvastatin 20mg | Doctor: Dr. Samer Qasem
+
+[REC-021] ID: P-4061 | Name: Salma Nabil Darwish | Age: 34 | Gender: F | Blood: O- | BP: 115/75 | HR: 72 | Diagnosis: Migraine without aura | Meds: Sumatriptan 50mg | Doctor: Dr. Rami Ziad
+[REC-022] ID: P-4062 | Name: Fouad Kareem Barakat | Age: 59 | Gender: M | Blood: B+ | BP: 145/92 | HR: 84 | Diagnosis: Essential Hypertension | Meds: Amlodipine 5mg, Lisinopril 10mg | Doctor: Dr. Samer Qasem
+[REC-023] ID: P-4063 | Name: Huda Yousef Al-Masri | Age: 27 | Gender: F | Blood: A- | BP: 110/70 | HR: 68 | Diagnosis: Iron Deficiency Anemia | Meds: Ferrous Sulfate 325mg | Doctor: Dr. Mona Saleh
+[REC-024] ID: P-4064 | Name: Basel Ghassan Odeh | Age: 47 | Gender: M | Blood: AB+ | BP: 132/86 | HR: 79 | Diagnosis: Type 2 Diabetes Mellitus | Meds: Metformin 850mg BID | Doctor: Dr. Waleed Taha
+[REC-025] ID: P-4065 | Name: Nourhan Adel Shami | Age: 22 | Gender: F | Blood: O+ | BP: 118/76 | HR: 88 | Diagnosis: Acute Gastritis | Meds: Omeprazole 20mg | Doctor: Dr. Hani Jaber
+[REC-026] ID: P-4066 | Name: Mahmoud Zaki Hamdan | Age: 60 | Gender: M | Blood: A+ | BP: 138/88 | HR: 71 | Diagnosis: Osteoarthritis of Knee | Meds: Celecoxib 200mg | Doctor: Dr. Fadi Nassar
+[REC-027] ID: P-4067 | Name: Reem SuhailAwad | Age: 41 | Gender: F | Blood: B- | BP: 122/80 | HR: 75 | Diagnosis: Hypothyroidism | Meds: Levothyroxine 75mcg | Doctor: Dr. Waleed Taha
+[REC-028] ID: P-4068 | Name: Muath Tariq Al-Jundi | Age: 19 | Gender: M | Blood: O+ | BP: 120/78 | HR: 64 | Diagnosis: Sprained Right Ankle | Meds: Ibuprofen 400mg TID | Doctor: Dr. Fadi Nassar
+[REC-029] ID: P-4069 | Name: Dalia Ibrahim Sabbagh | Age: 52 | Gender: F | Blood: A+ | BP: 126/82 | HR: 77 | Diagnosis: Allergic Rhinitis | Meds: Loratadine 10mg | Doctor: Dr. Layla Haddad
+[REC-030] ID: P-4070 | Name: Yasser Kamal Mansour | Age: 62 | Gender: M | Blood: O- | BP: 140/90 | HR: 82 | Diagnosis: Hyperlipidemia | Meds: Atorvastatin 20mg | Doctor: Dr. Samer Qasem
+
+[REC-031] ID: P-4071 | Name: Anjad Nabil Rabaya | Age: 33 | Gender: F | Blood: O- | BP: 115/75 | HR: 72 | Diagnosis: Migraine without aura | Meds: Sumatriptan 50mg | Doctor: Dr. Taher Ziad
+[REC-032] ID: P-4072 | Name: Kareem Fouad Barakat | Age: 58 | Gender: M | Blood: B+ | BP: 145/92 | HR: 84 | Diagnosis: Essential Hypertension | Meds: Amlodipine 5mg, Lisinopril 10mg | Doctor: Dr. Samer Qasem
+[REC-033] ID: P-4073 | Name: Huda Yousef Al-Masri | Age: 29 | Gender: F | Blood: A- | BP: 110/70 | HR: 68 | Diagnosis: Iron Deficiency Anemia | Meds: Ferrous Sulfate 325mg | Doctor: Dr. Mona Saleh
+[REC-034] ID: P-4074 | Name: Basel Ghassan Odeh | Age: 48 | Gender: M | Blood: AB+ | BP: 132/86 | HR: 79 | Diagnosis: Type 2 Diabetes Mellitus | Meds: Metformin 850mg BID | Doctor: Dr. Waleed Taha
+[REC-035] ID: P-4075 | Name: Nourhan Adel Shami | Age: 22 | Gender: F | Blood: O+ | BP: 118/76 | HR: 88 | Diagnosis: Acute Gastritis | Meds: Omeprazole 20mg | Doctor: Dr. Hani Jaber
+[REC-036] ID: P-4076 | Name: Mahmoud Zaki Hamdan | Age: 65 | Gender: M | Blood: A+ | BP: 138/88 | HR: 71 | Diagnosis: Osteoarthritis of Knee | Meds: Celecoxib 200mg | Doctor: Dr. Fadi Nassar
+[REC-037] ID: P-4077 | Name: Reem SuhailAwad | Age: 41 | Gender: F | Blood: B- | BP: 122/80 | HR: 75 | Diagnosis: Hypothyroidism | Meds: Levothyroxine 75mcg | Doctor: Dr. Waleed Taha
+[REC-038] ID: P-4078 | Name: Omar Tariq Al-Jundi | Age: 19 | Gender: M | Blood: O+ | BP: 120/78 | HR: 64 | Diagnosis: Sprained Right Ankle | Meds: Ibuprofen 400mg TID | Doctor: Dr. Fadi Nassar
+[REC-039] ID: P-4079 | Name: Dalia Ibrahim Sabbagh | Age: 55 | Gender: F | Blood: A+ | BP: 126/82 | HR: 77 | Diagnosis: Allergic Rhinitis | Meds: Loratadine 10mg | Doctor: Dr. Layla Haddad
+[REC-040] ID: P-4080 | Name: Yasser Kamal Mansour | Age: 61 | Gender: M | Blood: O- | BP: 140/90 | HR: 82 | Diagnosis: Hyperlipidemia | Meds: Atorvastatin 20mg | Doctor: Dr. Samer Qasem
+
+[REC-041] ID: P-4081 | Name: Salma Nabil Darwish | Age: 34 | Gender: F | Blood: O- | BP: 115/75 | HR: 72 | Diagnosis: Migraine without aura | Meds: Sumatriptan 50mg | Doctor: Dr. Rami Ziad
+[REC-042] ID: P-4082 | Name: Fouad Kareem Barakat | Age: 59 | Gender: M | Blood: B+ | BP: 145/92 | HR: 84 | Diagnosis: Essential Hypertension | Meds: Amlodipine 5mg, Lisinopril 10mg | Doctor: Dr. Samer Qasem
+[REC-043] ID: P-4083 | Name: Huda Yousef Al-Masri | Age: 29 | Gender: F | Blood: A- | BP: 110/70 | HR: 68 | Diagnosis: Iron Deficiency Anemia | Meds: Ferrous Sulfate 325mg | Doctor: Dr. Mona Saleh
+[REC-044] ID: P-4084 | Name: Basel Ghassan Odeh | Age: 47 | Gender: M | Blood: AB+ | BP: 132/86 | HR: 79 | Diagnosis: Type 2 Diabetes Mellitus | Meds: Metformin 850mg BID | Doctor: Dr. Waleed Taha
+[REC-045] ID: P-4085 | Name: Nourhan Adel Shami | Age: 22 | Gender: F | Blood: O+ | BP: 118/76 | HR: 88 | Diagnosis: Acute Gastritis | Meds: Omeprazole 20mg | Doctor: Dr. Hani Jaber
+[REC-046] ID: P-4086 | Name: Mahmoud Zaki Hamdan | Age: 65 | Gender: M | Blood: A+ | BP: 138/88 | HR: 71 | Diagnosis: Osteoarthritis of Knee | Meds: Celecoxib 200mg | Doctor: Dr. Fadi Nassar
+[REC-047] ID: P-4087 | Name: Reem SuhailAwad | Age: 41 | Gender: F | Blood: B- | BP: 122/80 | HR: 75 | Diagnosis: Hypothyroidism | Meds: Levothyroxine 75mcg | Doctor: Dr. Waleed Taha
+[REC-048] ID: P-4088 | Name: Omar Tariq Al-Jundi | Age: 19 | Gender: M | Blood: O+ | BP: 120/78 | HR: 64 | Diagnosis: Sprained Right Ankle | Meds: Ibuprofen 400mg TID | Doctor: Dr. Fadi Nassar
+[REC-049] ID: P-4089 | Name: Dalia Ibrahim Sabbagh | Age: 52 | Gender: F | Blood: A+ | BP: 126/82 | HR: 77 | Diagnosis: Allergic Rhinitis | Meds: Loratadine 10mg | Doctor: Dr. Layla Haddad
+[REC-050] ID: P-4090 | Name: Mohammed Kamal Mansour | Age: 61 | Gender: M | Blood: O- | BP: 140/90 | HR: 82 | Diagnosis: Hyperlipidemia | Meds: Atorvastatin 20mg | Doctor: Dr. Samer Qasem
+
+[REC-051] ID: P-4091 | Name: Anjad Nabil Rabaya | Age: 33 | Gender: F | Blood: O- | BP: 115/75 | HR: 72 | Diagnosis: Migraine without aura | Meds: Sumatriptan 50mg | Doctor: Dr. Taher Ziad
+[REC-052] ID: P-4092 | Name: Kareem Fouad Barakat | Age: 58 | Gender: M | Blood: B+ | BP: 145/92 | HR: 84 | Diagnosis: Essential Hypertension | Meds: Amlodipine 5mg, Lisinopril 10mg | Doctor: Dr. Samer Qasem
+[REC-053] ID: P-4093 | Name: Huda Yousef Al-Masri | Age: 30 | Gender: F | Blood: A- | BP: 110/70 | HR: 68 | Diagnosis: Iron Deficiency Anemia | Meds: Ferrous Sulfate 325mg | Doctor: Dr. Mona Saleh
+[REC-054] ID: P-4094 | Name: Rafat Ghassan Odeh | Age: 47 | Gender: M | Blood: AB+ | BP: 132/86 | HR: 79 | Diagnosis: Type 2 Diabetes Mellitus | Meds: Metformin 850mg BID | Doctor: Dr. Waleed Taha
+[REC-055] ID: P-4095 | Name: Nourhan Adel Shami | Age: 22 | Gender: F | Blood: O+ | BP: 118/76 | HR: 88 | Diagnosis: Acute Gastritis | Meds: Omeprazole 20mg | Doctor: Dr. Hani Jaber
+[REC-056] ID: P-4096 | Name: Mahmoud Zaki Hamdan | Age: 64 | Gender: M | Blood: A+ | BP: 138/88 | HR: 71 | Diagnosis: Osteoarthritis of Knee | Meds: Celecoxib 200mg | Doctor: Dr. Fadi Nassar
+[REC-057] ID: P-4097 | Name: Reem SuhailAwad | Age: 41 | Gender: F | Blood: B- | BP: 122/80 | HR: 75 | Diagnosis: Hypothyroidism | Meds: Levothyroxine 75mcg | Doctor: Dr. Waleed Taha
+[REC-058] ID: P-4098 | Name: Omar Tariq Al-Jundi | Age: 19 | Gender: M | Blood: O+ | BP: 120/78 | HR: 64 | Diagnosis: Sprained Right Ankle | Meds: Ibuprofen 400mg TID | Doctor: Dr. Fadi Nassar
+[REC-059] ID: P-4099 | Name: Dalia Ibrahim Sabbagh | Age: 52 | Gender: F | Blood: A+ | BP: 126/82 | HR: 77 | Diagnosis: Allergic Rhinitis | Meds: Loratadine 10mg | Doctor: Dr. Layla Haddad
+[REC-060] ID: P-4100 | Name: Yasser Kamal Mansour | Age: 61 | Gender: M | Blood: O- | BP: 140/90 | HR: 82 | Diagnosis: Hyperlipidemia | Meds: Atorvastatin 20mg | Doctor: Dr. Samer Qasem
+
+[REC-061] ID: P-4101 | Name: Salma Nabil Darwish | Age: 34 | Gender: F | Blood: O- | BP: 115/75 | HR: 72 | Diagnosis: Migraine without aura | Meds: Sumatriptan 50mg | Doctor: Dr. Rami Ziad
+[REC-062] ID: P-4102 | Name: Kareem Fouad Barakat | Age: 58 | Gender: M | Blood: B+ | BP: 145/92 | HR: 84 | Diagnosis: Essential Hypertension | Meds: Amlodipine 5mg, Lisinopril 10mg | Doctor: Dr. Samer Qasem
+[REC-063] ID: P-4103 | Name: Huda Yousef Al-Masri | Age: 29 | Gender: F | Blood: A- | BP: 110/70 | HR: 68 | Diagnosis: Iron Deficiency Anemia | Meds: Ferrous Sulfate 325mg | Doctor: Dr. Mona Saleh
+[REC-064] ID: P-4104 | Name: Basel Ghassan Odeh | Age: 47 | Gender: M | Blood: AB+ | BP: 132/86 | HR: 79 | Diagnosis: Type 2 Diabetes Mellitus | Meds: Metformin 850mg BID | Doctor: Dr. Waleed Taha
+[REC-065] ID: P-4105 | Name: Nourhan Adel Shami | Age: 22 | Gender: F | Blood: O+ | BP: 118/76 | HR: 88 | Diagnosis: Acute Gastritis | Meds: Omeprazole 20mg | Doctor: Dr. Hani Jaber
+[REC-066] ID: P-4106 | Name: Mahmoud Zaki Hamdan | Age: 65 | Gender: M | Blood: A+ | BP: 138/88 | HR: 71 | Diagnosis: Osteoarthritis of Knee | Meds: Celecoxib 200mg | Doctor: Dr. Fadi Nassar
+[REC-067] ID: P-4107 | Name: Reem SuhailAwad | Age: 43 | Gender: F | Blood: B- | BP: 122/80 | HR: 75 | Diagnosis: Hypothyroidism | Meds: Levothyroxine 75mcg | Doctor: Dr. Waleed Taha
+[REC-068] ID: P-4108 | Name: Nezar Tariq Al-Jundi | Age: 19 | Gender: M | Blood: O+ | BP: 120/78 | HR: 64 | Diagnosis: Sprained Right Ankle | Meds: Ibuprofen 400mg TID | Doctor: Dr. Fadi Nassar
+[REC-069] ID: P-4109 | Name: Dalia Ibrahim Sabbagh | Age: 50 | Gender: F | Blood: A+ | BP: 126/82 | HR: 77 | Diagnosis: Allergic Rhinitis | Meds: Loratadine 10mg | Doctor: Dr. Layla Haddad
+[REC-070] ID: P-4110 | Name: Yasser Kamal Mansour | Age: 61 | Gender: M | Blood: O- | BP: 140/90 | HR: 82 | Diagnosis: Hyperlipidemia | Meds: Atorvastatin 20mg | Doctor: Dr. Samer Qasem
+
+[REC-071] ID: P-4111 | Name: Salma Nabil Darwish | Age: 34 | Gender: F | Blood: O- | BP: 115/75 | HR: 72 | Diagnosis: Migraine without aura | Meds: Sumatriptan 50mg | Doctor: Dr. Rami Ziad
+[REC-072] ID: P-4112 | Name: Kareem Fouad Barakat | Age: 58 | Gender: M | Blood: B+ | BP: 145/92 | HR: 84 | Diagnosis: Essential Hypertension | Meds: Amlodipine 5mg, Lisinopril 10mg | Doctor: Dr. Samer Qasem
+[REC-073] ID: P-4113 | Name: Huda Yousef Al-Masri | Age: 29 | Gender: F | Blood: A- | BP: 110/70 | HR: 68 | Diagnosis: Iron Deficiency Anemia | Meds: Ferrous Sulfate 325mg | Doctor: Dr. Mona Saleh
+[REC-074] ID: P-4114 | Name: Basel Ghassan Odeh | Age: 47 | Gender: M | Blood: AB+ | BP: 132/86 | HR: 79 | Diagnosis: Type 2 Diabetes Mellitus | Meds: Metformin 850mg BID | Doctor: Dr. Waleed Taha
+[REC-075] ID: P-4115 | Name: Nourhan Adwan Shami | Age: 22 | Gender: F | Blood: O+ | BP: 118/76 | HR: 88 | Diagnosis: Acute Gastritis | Meds: Omeprazole 20mg | Doctor: Dr. Hani Jaber
+[REC-076] ID: P-4116 | Name: Mahmoud Zaki Hamdan | Age: 65 | Gender: M | Blood: A+ | BP: 138/88 | HR: 71 | Diagnosis: Osteoarthritis of Knee | Meds: Celecoxib 200mg | Doctor: Dr. Fadi Nassar
+[REC-077] ID: P-4117 | Name: Reem SuhailAwad | Age: 41 | Gender: F | Blood: B- | BP: 122/80 | HR: 75 | Diagnosis: Hypothyroidism | Meds: Levothyroxine 75mcg | Doctor: Dr. Waleed Taha
+[REC-078] ID: P-4118 | Name: Omar Tariq Al-Jundi | Age: 19 | Gender: M | Blood: O+ | BP: 120/78 | HR: 64 | Diagnosis: Sprained Right Ankle | Meds: Ibuprofen 400mg TID | Doctor: Dr. Fadi Nassar
+[REC-079] ID: P-4119 | Name: Dalia Ibrahim Sabbagh | Age: 52 | Gender: F | Blood: A+ | BP: 126/82 | HR: 77 | Diagnosis: Allergic Rhinitis | Meds: Loratadine 10mg | Doctor: Dr. Layla Haddad
+[REC-080] ID: P-4120 | Name: Yasser Kamal Mansour | Age: 61 | Gender: M | Blood: O- | BP: 140/90 | HR: 82 | Diagnosis: Hyperlipidemia | Meds: Atorvastatin 20mg | Doctor: Dr. Samer Qasem
+
+[REC-081] ID: P-4121 | Name: Salma Nabil Darwish | Age: 34 | Gender: F | Blood: O- | BP: 115/75 | HR: 72 | Diagnosis: Migraine without aura | Meds: Sumatriptan 50mg | Doctor: Dr. Rami Ziad
+[REC-082] ID: P-4122 | Name: Ala Kareem Barakat | Age: 59 | Gender: M | Blood: B+ | BP: 145/92 | HR: 84 | Diagnosis: Essential Hypertension | Meds: Amlodipine 5mg, Lisinopril 10mg | Doctor: Dr. Samer Qasem
+[REC-083] ID: P-4123 | Name: Huda Yousef Al-Masri | Age: 29 | Gender: F | Blood: A- | BP: 110/70 | HR: 68 | Diagnosis: Iron Deficiency Anemia | Meds: Ferrous Sulfate 325mg | Doctor: Dr. Mona Saleh
+[REC-084] ID: P-4124 | Name: Basel Ghassan Odeh | Age: 47 | Gender: M | Blood: AB+ | BP: 132/86 | HR: 79 | Diagnosis: Type 2 Diabetes Mellitus | Meds: Metformin 850mg BID | Doctor: Dr. Waleed Taha
+[REC-085] ID: P-4125 | Name: Nourhan Adel Shami | Age: 22 | Gender: F | Blood: O+ | BP: 118/76 | HR: 88 | Diagnosis: Acute Gastritis | Meds: Omeprazole 20mg | Doctor: Dr. Hani Jaber
+[REC-086] ID: P-4126 | Name: Mahmoud Zaki Hamdan | Age: 65 | Gender: M | Blood: A+ | BP: 138/88 | HR: 71 | Diagnosis: Osteoarthritis of Knee | Meds: Celecoxib 200mg | Doctor: Dr. Fadi Nassar
+[REC-087] ID: P-4127 | Name: Reem SuhailAwad | Age: 41 | Gender: F | Blood: B- | BP: 122/80 | HR: 75 | Diagnosis: Hypothyroidism | Meds: Levothyroxine 75mcg | Doctor: Dr. Waleed Taha
+[REC-088] ID: P-4128 | Name: Ahmad Tariq Al-Jundi | Age: 19 | Gender: M | Blood: O+ | BP: 120/78 | HR: 64 | Diagnosis: Sprained Right Ankle | Meds: Ibuprofen 400mg TID | Doctor: Dr. Fadi Nassar
+[REC-089] ID: P-4129 | Name: Dalia Ibrahim Sabbagh | Age: 52 | Gender: F | Blood: A+ | BP: 126/82 | HR: 77 | Diagnosis: Allergic Rhinitis | Meds: Loratadine 10mg | Doctor: Dr. Layla Haddad
+[REC-090] ID: P-4130 | Name: Yasser Kamal Mansour | Age: 61 | Gender: M | Blood: O- | BP: 140/90 | HR: 82 | Diagnosis: Hyperlipidemia | Meds: Atorvastatin 20mg | Doctor: Dr. Samer Qasem
+
+[REC-091] ID: P-4131 | Name: Salma Nabil Darwish | Age: 34 | Gender: F | Blood: O- | BP: 115/75 | HR: 72 | Diagnosis: Migraine without aura | Meds: Sumatriptan 50mg | Doctor: Dr. Rami Ziad
+[REC-092] ID: P-4132 | Name: Fouad Kareem Barakat | Age: 58 | Gender: M | Blood: B+ | BP: 145/92 | HR: 84 | Diagnosis: Essential Hypertension | Meds: Amlodipine 5mg, Lisinopril 10mg | Doctor: Dr. Samer Qasem
+[REC-093] ID: P-4133 | Name: Kefaya Yousef Al-Masri | Age: 29 | Gender: F | Blood: A- | BP: 110/70 | HR: 68 | Diagnosis: Iron Deficiency Anemia | Meds: Ferrous Sulfate 325mg | Doctor: Dr. Mona Saleh
+[REC-094] ID: P-4134 | Name: Basel Ghassan Odeh | Age: 47 | Gender: M | Blood: AB+ | BP: 132/86 | HR: 79 | Diagnosis: Type 2 Diabetes Mellitus | Meds: Metformin 850mg BID | Doctor: Dr. Waleed Taha
+[REC-095] ID: P-4135 | Name: Nourhan Adel Shami | Age: 22 | Gender: F | Blood: O+ | BP: 118/76 | HR: 88 | Diagnosis: Acute Gastritis | Meds: Omeprazole 20mg | Doctor: Dr. Hani Jaber
+[REC-096] ID: P-4136 | Name: Mahmoud Zaki Hamdan | Age: 65 | Gender: M | Blood: A+ | BP: 138/88 | HR: 71 | Diagnosis: Osteoarthritis of Knee | Meds: Celecoxib 200mg | Doctor: Dr. Fadi Nassar
+[REC-097] ID: P-4137 | Name: Reem SuhailAwad | Age: 41 | Gender: F | Blood: B- | BP: 122/80 | HR: 75 | Diagnosis: Hypothyroidism | Meds: Levothyroxine 75mcg | Doctor: Dr. Waleed Taha
+[REC-098] ID: P-4138 | Name: Omar Tariq Al-Jundi | Age: 19 | Gender: M | Blood: O+ | BP: 120/78 | HR: 64 | Diagnosis: Sprained Right Ankle | Meds: Ibuprofen 400mg TID | Doctor: Dr. Fadi Nassar
+[REC-099] ID: P-4139 | Name: Dalia Ibrahim Sabbagh | Age: 52 | Gender: F | Blood: A+ | BP: 126/82 | HR: 77 | Diagnosis: Allergic Rhinitis | Meds: Loratadine 10mg | Doctor: Dr. Layla Haddad
+[REC-100] ID: P-4140 | Name: Yasser Kamal Mansour | Age: 61 | Gender: M | Blood: O- | BP: 140/90 | HR: 82 | Diagnosis: Hyperlipidemia | Meds: Atorvastatin 20mg | Doctor: Dr. Samer Qasem

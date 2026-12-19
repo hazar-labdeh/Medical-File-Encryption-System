@@ -1,0 +1,10 @@
+                    ELECTRONIC HEALTH RECORD (EHR) - CONFIDENTIAL
+
+Record_ID: EHR-2026-88412 | Timestamp: 2026-12-01 08:15:22 UTC
+Patient_Name: Adnan Fuad Al-Khalid | DOB: 1990-06-20 | Gender: Male
+National_ID: 944175521 | Blood_Type: A+ | Weight_kg: 83.5 | Height_cm: 176
+Vitals: BP 128/84 mmHg | HR 76 bpm | Temp 36.8 C | SpO2 98%
+Primary_Diagnosis: Acute Bronchitis (ICD-10: J20.9)
+Allergies: Penicillin (Severe Rash)
+Prescribed_Medication: Azithromycin 500mg (1 tab daily for 3 days), Salbutamol Inhaler PRN
+Attending_Physician: Dr. Aseel Shehab (Pulmonology Dept)
