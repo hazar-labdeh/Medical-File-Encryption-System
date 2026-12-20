@@ -2,6 +2,12 @@ import tkinter as tk
 from tkinter import filedialog, messagebox
 from pathlib import Path
 
+from encryption import encrypt_file as process_encryption
+from decryption import decrypt_file as process_decryption
+from key_manager import validate_transposition_key
+from recovery import recover_transposition_key
+from recovery import recover_transposition_key
+
 
 # Colors
 BLACK = "#171717"
@@ -291,8 +297,9 @@ class EncryptionApp:
 
         file_path = filedialog.askopenfilename(
             title="Select File",
-            initialdir="data",
+            initialdir=str(Path(__file__).resolve().parent / "data"),
             filetypes=[
+                ("Supported Files", "*.txt *.enc"),
                 ("Text Files", "*.txt"),
                 ("Encrypted Files", "*.enc"),
                 ("All Files", "*.*")
@@ -352,13 +359,27 @@ class EncryptionApp:
         if not self.validate_input():
             return
 
-        key = self.key_entry.get()
+        try:
+            key = validate_transposition_key(self.key_entry.get())
+            output_path, key_path, recovery_path, recovery_code = process_encryption(
+                self.input_file, key
+            )
 
-        # Connect encryption.py here
+            self.status_label.config(text="Status: Encryption completed successfully.")
 
-        self.status_label.config(
-            text="Status: Encryption module not connected yet."
-        )
+            messagebox.showinfo(
+                "Encryption Successful",
+                f"File encrypted successfully!\n\n"
+                f"Encrypted file:\n{output_path}\n\n"
+                f"OTP key file:\n{key_path}\n\n"
+                f"Recovery code (save it safely):\n{recovery_code}\n\n"
+                "Use this recovery code if you forget your Secret Key.",
+                parent=self.root
+            )
+
+        except Exception as error:
+            self.status_label.config(text="Status: Encryption failed.")
+            messagebox.showerror("Encryption Error", str(error), parent=self.root)
 
     # Decryption
     def decrypt_file(self):
@@ -366,27 +387,43 @@ class EncryptionApp:
         if not self.validate_input():
             return
 
-        key = self.key_entry.get()
+        try:
+            key = validate_transposition_key(self.key_entry.get())
+            output_path = process_decryption(self.input_file, key)
 
-        # Connect decryption function here
+            self.status_label.config(text="Status: Decryption completed successfully.")
 
-        self.status_label.config(
-            text="Status: Decryption module not connected yet."
-        )
+            messagebox.showinfo(
+                "Decryption Successful",
+                f"File decrypted successfully!\n\n"
+                f"Restored file:\n{output_path}",
+                parent=self.root
+            )
+
+        except Exception as error:
+            self.status_label.config(text="Status: Decryption failed.")
+            messagebox.showerror("Decryption Error", str(error), parent=self.root)
 
     # Recovery window
     def recover_window(self):
 
         if not self.input_file:
-
             messagebox.showwarning(
                 "Missing File",
-                "Please select the encrypted file first."
+                "Please select the encrypted file first.",
+                parent=self.root
+            )
+            return
+
+        if not self.input_file.lower().endswith(".enc"):
+            messagebox.showwarning(
+                "Invalid File",
+                "Please select the encrypted .enc file first.",
+                parent=self.root
             )
             return
 
         window = tk.Toplevel(self.root)
-
         window.title("Recover Key")
         window.geometry("450x280")
         window.configure(bg=WHITE)
@@ -426,10 +463,9 @@ class EncryptionApp:
 
         def recover():
 
-            recovery_code = recovery_entry.get()
+            recovery_code = recovery_entry.get().strip()
 
-            if not recovery_code.strip():
-
+            if not recovery_code:
                 messagebox.showwarning(
                     "Missing Code",
                     "Please enter your recovery code.",
@@ -437,13 +473,26 @@ class EncryptionApp:
                 )
                 return
 
-            # Connect recovery function here
+            try:
+                recovered_key = recover_transposition_key(
+                    self.input_file, recovery_code
+                )
 
-            messagebox.showinfo(
-                "Recovery",
-                "Recovery module not connected yet.",
-                parent=window
-            )
+                self.key_entry.delete(0, tk.END)
+                self.key_entry.insert(0, recovered_key)
+                self.key_entry.config(show="*")
+                self.show_button.config(text="Show")
+                self.status_label.config(text="Status: Secret Key recovered successfully.")
+
+                messagebox.showinfo(
+                    "Recovery Successful",
+                    "Your Secret Key has been recovered and filled in the main window.",
+                    parent=window
+                )
+                window.destroy()
+
+            except Exception as error:
+                messagebox.showerror("Recovery Error", str(error), parent=window)
 
         tk.Button(
             window,
