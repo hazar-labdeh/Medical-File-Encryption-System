@@ -3,7 +3,8 @@ import json
 import os
 from pathlib import Path
 
-from otp import generate_otp_key
+from otp import generate_otp_seed, SEED_SIZE
+
 
 DEFAULT_TRANSPOSITION_KEY = "SHOES"
 
@@ -30,6 +31,7 @@ def _source_stem(file_path):
 
 
 def get_otp_key_path(file_path):
+    # Keep the existing .key path so the GUI and project folder structure stay unchanged.
     return get_keys_directory(file_path) / (
         _source_stem(file_path) + ".key"
     )
@@ -60,48 +62,74 @@ def validate_transposition_key(key):
     return key
 
 
-def create_otp_key(data_length):
-    return generate_otp_key(data_length)
+def create_otp_seed():
+    return generate_otp_seed()
 
 
-def save_otp_key(key_path, otp_key):
-    key_data = {
-        "version": 1,
-        "otp_key": base64.b64encode(otp_key).decode("ascii")
+def save_otp_seed(key_path, seed):
+    if not isinstance(seed, (bytes, bytearray)) or len(seed) != SEED_SIZE:
+        raise ValueError("Invalid OTP seed.")
+
+    seed_data = {
+        "version": 2,
+        "seed": base64.b64encode(bytes(seed)).decode("ascii")
     }
 
     temporary_path = str(key_path) + ".tmp"
 
-    with open(temporary_path, "w", encoding="utf-8") as file:
-        json.dump(key_data, file)
+    try:
+        with open(temporary_path, "w", encoding="utf-8") as file:
+            json.dump(seed_data, file, separators=(",", ":"))
 
-    os.replace(temporary_path, key_path)
+        os.replace(temporary_path, key_path)
+
+    except OSError:
+        Path(temporary_path).unlink(missing_ok=True)
+        raise
 
 
-def load_otp_key(key_path):
+def load_otp_seed(key_path):
     if not os.path.exists(key_path):
         raise FileNotFoundError(
-            "OTP key file was not found. "
+            "OTP seed file was not found. "
             "Keep the matching .key file in the keys folder."
         )
 
     try:
         with open(key_path, "r", encoding="utf-8") as file:
-            key_data = json.load(file)
+            seed_data = json.load(file)
 
-        if key_data.get("version") != 1:
-            raise ValueError("Unsupported OTP key file version.")
+        if seed_data.get("version") != 2:
+            raise ValueError("Unsupported OTP seed file version.")
 
-        encoded_key = key_data["otp_key"]
+        encoded_seed = seed_data["seed"]
 
-        if not isinstance(encoded_key, str):
-            raise ValueError("Invalid OTP key format.")
+        if not isinstance(encoded_seed, str):
+            raise ValueError("Invalid OTP seed format.")
 
-        return base64.b64decode(encoded_key, validate=True)
+        seed = base64.b64decode(encoded_seed, validate=True)
+
+        if len(seed) != SEED_SIZE:
+            raise ValueError("Invalid OTP seed length.")
+
+        return seed
 
     except (json.JSONDecodeError, KeyError,
             UnicodeDecodeError, TypeError) as error:
 
         raise ValueError(
-            "OTP key file is invalid or corrupted."
+            "OTP seed file is invalid or corrupted."
         ) from error
+
+
+# Compatibility aliases for any existing imports elsewhere in the project.
+def create_otp_key():
+    return create_otp_seed()
+
+
+def save_otp_key(key_path, seed):
+    return save_otp_seed(key_path, seed)
+
+
+def load_otp_key(key_path):
+    return load_otp_seed(key_path)

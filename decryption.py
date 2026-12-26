@@ -9,7 +9,7 @@ from otp import otp_decrypt
 
 from key_manager import (
     validate_transposition_key,
-    load_otp_key,
+    load_otp_seed,
     get_otp_key_path
 )
 
@@ -17,12 +17,14 @@ from file_handler import read_file, save_file
 
 
 MAGIC = "SECUREMED"
-FORMAT_VERSION = 1
+FORMAT_VERSION = 2
 
 
-def _authentication_tag(otp_key, ciphertext, metadata_without_tag):
-    mac_key = hashlib.sha256(
-        b"SecureMed integrity key v1" + otp_key
+def _authentication_tag(otp_seed, ciphertext, metadata_without_tag):
+    mac_key = hmac.new(
+        otp_seed,
+        b"SecureMed integrity key v2",
+        hashlib.sha256
     ).digest()
 
     authenticated_data = (
@@ -72,7 +74,7 @@ def decrypt_file(input_path, transposition_key):
 
         if metadata.get("algorithm") != (
             "Columnar Transposition followed by "
-            "One-Time Pad (XOR)"
+            "Seed-based HMAC-SHA256 XOR Stream Cipher"
         ):
             raise ValueError(
                 "Unsupported encryption algorithm."
@@ -90,7 +92,9 @@ def decrypt_file(input_path, transposition_key):
 
         if (
             not isinstance(padding_count, int)
+            or isinstance(padding_count, bool)
             or not isinstance(original_length, int)
+            or isinstance(original_length, bool)
         ):
             raise ValueError(
                 "Invalid encrypted file metadata."
@@ -116,32 +120,26 @@ def decrypt_file(input_path, transposition_key):
             "Invalid or corrupted encrypted file."
         ) from error
 
-    key_path = str(get_otp_key_path(input_path))
-    otp_key = load_otp_key(key_path)
-
-    if len(otp_key) != len(encrypted_data):
-        raise ValueError(
-            "OTP key does not match the encrypted data. "
-            "The key file may be wrong."
-        )
+    seed_path = str(get_otp_key_path(input_path))
+    otp_seed = load_otp_seed(seed_path)
 
     metadata_without_tag = dict(metadata)
     del metadata_without_tag["hmac_sha256"]
 
     expected_tag = _authentication_tag(
-        otp_key,
+        otp_seed,
         encrypted_data,
         metadata_without_tag
     )
 
     if not hmac.compare_digest(stored_tag, expected_tag):
         raise ValueError(
-            "Wrong OTP key or corrupted encrypted file."
+            "Wrong OTP seed or corrupted encrypted file."
         )
 
     transposed_data = otp_decrypt(
         encrypted_data,
-        otp_key
+        otp_seed
     )
 
     original_data = decrypt_transposition(

@@ -9,8 +9,8 @@ from otp import otp_encrypt
 
 from key_manager import (
     validate_transposition_key,
-    create_otp_key,
-    save_otp_key,
+    create_otp_seed,
+    save_otp_seed,
     get_otp_key_path,
     get_recovery_path
 )
@@ -20,12 +20,14 @@ from recovery import create_recovery_file
 
 
 MAGIC = "SECUREMED"
-FORMAT_VERSION = 1
+FORMAT_VERSION = 2
 
 
-def _authentication_tag(otp_key, ciphertext, metadata_without_tag):
-    mac_key = hashlib.sha256(
-        b"SecureMed integrity key v1" + otp_key
+def _authentication_tag(otp_seed, ciphertext, metadata_without_tag):
+    mac_key = hmac.new(
+        otp_seed,
+        b"SecureMed integrity key v2",
+        hashlib.sha256
     ).digest()
 
     authenticated_data = (
@@ -50,7 +52,6 @@ def encrypt_file(input_path, transposition_key):
     )
 
     input_path = str(input_path)
-
     original_data = read_file(input_path)
 
     if not original_data:
@@ -63,11 +64,12 @@ def encrypt_file(input_path, transposition_key):
         transposition_key
     )
 
-    otp_key = create_otp_key(len(transposed_data))
+    # Store only the small seed. The full-length stream is regenerated when needed.
+    otp_seed = create_otp_seed()
 
     encrypted_data = otp_encrypt(
         transposed_data,
-        otp_key
+        otp_seed
     )
 
     metadata = {
@@ -75,7 +77,7 @@ def encrypt_file(input_path, transposition_key):
         "version": FORMAT_VERSION,
         "algorithm": (
             "Columnar Transposition followed by "
-            "One-Time Pad (XOR)"
+            "Seed-based HMAC-SHA256 XOR Stream Cipher"
         ),
         "padding_count": padding_count,
         "original_length": len(original_data),
@@ -86,13 +88,12 @@ def encrypt_file(input_path, transposition_key):
     }
 
     metadata["hmac_sha256"] = _authentication_tag(
-        otp_key,
+        otp_seed,
         encrypted_data,
         metadata
     )
 
     output_path = input_path + ".enc"
-
     key_path = str(get_otp_key_path(input_path))
     recovery_path = str(get_recovery_path(input_path))
 
@@ -115,7 +116,7 @@ def encrypt_file(input_path, transposition_key):
     )
 
     try:
-        save_otp_key(key_path, otp_key)
+        save_otp_seed(key_path, otp_seed)
 
         recovery_path, recovery_code = create_recovery_file(
             input_path,
